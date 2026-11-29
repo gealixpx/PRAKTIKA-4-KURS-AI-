@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Бджолокінь ToDo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="hero">
+      <img id="mascot" class="mascot" src="horse.jpg" alt="Бджолокінь — кінь з тілом бджоли">
+      <h1>Завдання Бджолоконя</h1>
+      <div id="bubble" class="bubble" role="status"></div>
+    </header>
+    <p class="counter" id="counter" aria-live="polite"></p>
+
+    <form id="task-form" class="task-form">
+      <input id="task-input" type="text" placeholder="Що потрібно зробити?" maxlength="120" autocomplete="off" required>
+      <button type="submit">Додати завдання</button>
+    </form>
+
+    <ul id="task-list" class="task-list"></ul>
+    <p id="empty" class="empty" hidden>Список порожній. Додайте перше завдання.</p>
+  </main>
+  <script src="effects.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
